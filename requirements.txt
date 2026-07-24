@@ -1,0 +1,6 @@
+# Runtime: none required — the core tool uses only the Python standard library.
+# Optional: install `openai` to enable LLM-enhanced alert summaries.
+# openai>=1.0.0
+
+# Dev / test
+pytest>=8.0.0
